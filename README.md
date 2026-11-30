@@ -3,7 +3,7 @@
 專為 Windows 桌面打造的現代化串流追劇體驗——靈感源自 Netflix 影院級暗黑視覺設計，單檔免安裝、開箱即用，支援探索刷劇、一鍵無縫追劇、批次離線快取與純鍵盤／滑鼠操控。
 
 > 本倉庫僅用於發佈 Windows 執行檔（`.exe`）與更新說明。  
-> 👉 **[立即下載最新版 Hongguo-TV.exe (v0.2.172-custom.38)](https://github.com/kennynokoo/hongguo-tv-releases/releases/download/Hongguo-TV-v0.2.172-custom.38/Hongguo-TV-1130.exe)** · **[查看所有 Releases](https://github.com/kennynokoo/hongguo-tv-releases/releases)**
+> 👉 **[立即下載最新版 Hongguo-TV.exe (v0.3.100)](https://github.com/kennynokoo/hongguo-tv-releases/releases/download/v0.3.100/Hongguo-TV.exe)** · **[查看所有 Releases](https://github.com/kennynokoo/hongguo-tv-releases/releases)**
 
 ---
 
@@ -49,6 +49,6 @@
 2. 確認系統環境為 **Windows 10 / 11 (64-bit)**（內建 Microsoft Edge WebView2 執行階段即可執行）。
 3. 直接雙擊開啟，可搭配右上角個人帳號設定同步追更與觀看紀錄，或免登入直接探索瀏覽。
 
-### 最新版本驗證資訊 (`v0.2.172-custom.37`)
+### 最新版本驗證資訊 (`v0.3.100`)
 - **檔案**：`Hongguo-TV.exe`（`29,467,136` bytes）
 - **SHA-256**：`a4e0d9a4eabb60d77435c2fe14c9499c4876365a6918dec0120ac091a6e2772e`
