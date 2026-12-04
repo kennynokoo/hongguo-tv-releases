@@ -54,5 +54,5 @@
 從 v0.3.102 或更早版本升級時，請先手動下載並執行。之後程式會預設在背景檢查、下載並驗證新版，等你在「設定 → 應用程式更新」選擇「重啟更新」才會安裝。設定頁也可以手動檢查更新或停用背景檢查與下載。
 
 ### 最新版本驗證資訊
-- **檔案**：`Hongguo-TV.exe`（`29,662,208` bytes）
-- **SHA-256**：`07136446312709b2ccd1739efb63aedde1a6c649faac91ae9e65dd228bbbd8de`
+
+請在 [GitHub 最新發行版](https://github.com/kennynokoo/hongguo-tv-releases/releases/latest#assets)的「Assets」區塊，查看 `Hongguo-TV.exe` 的檔案大小與 SHA-256。若下載的是舊版，請以該版本的發行附件為準。
