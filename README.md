@@ -1,4 +1,4 @@
-# 紅果短劇 Windows 桌面版 (Hongguo TV Desktop)
+# 紅果短劇 Windows 桌面版/手機版 (Hongguo TV)
 
 專為 Windows 桌面打造的現代化串流追劇體驗——靈感源自 Netflix 影院級暗黑視覺設計，單檔免安裝、開箱即用，支援探索刷劇、一鍵無縫追劇、批次離線快取與純鍵盤／滑鼠操控。
 
