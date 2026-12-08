@@ -4,8 +4,10 @@
 
 > 本倉庫僅用於發佈 Windows 執行檔（`.exe`）與更新說明。  
 > 👉 **[立即下載電腦最新版 Hongguo-TV.exe](https://github.com/kennynokoo/hongguo-tv-releases/releases/download/v0.3.114/Hongguo-TV.exe)**  ·
-> 👉 **[立即下載Android最新版 Hongguo-TV.exe](https://github.com/kennynokoo/hongguo-tv-releases/releases/download/v0.3.114/Hongguo-Android-1.0.0.apk)**  ·
-> **[查看所有 Releases](https://github.com/kennynokoo/hongguo-tv-releases/releases)**
+>
+> 👉 **[立即下載Android最新版 Hongguo-TV.apk](https://github.com/kennynokoo/hongguo-tv-releases/releases/download/v0.3.114/Hongguo-Android-1.0.0.apk)**  ·
+>
+>  **[查看所有 Releases](https://github.com/kennynokoo/hongguo-tv-releases/releases)**
 
 
 ---
